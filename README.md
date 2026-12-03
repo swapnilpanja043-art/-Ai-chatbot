@@ -1,4 +1,4 @@
-	# rule  bases AI python chatbot
+# rule  bases AI python chatbot
 import datetime
 import time
 
